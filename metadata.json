@@ -1,0 +1,6 @@
+{
+  "name": "Cradle",
+  "description": "Real-time peer-to-peer baby monitor with live video calling, motion and sound detection, two-way talk, and synced activity logs.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
